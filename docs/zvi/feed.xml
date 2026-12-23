@@ -6,7 +6,7 @@
     <atom:link href="https://martinmilbradt.de/blog-summaries/zvi/feed.xml" rel="self" type="application/rss+xml"/>
     <description>LLM-generated four-paragraph summaries of Zvi Mowshowitz's blog posts.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:44:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:50:07 +0000</lastBuildDate>
     <item>
       <title>Claude Opus 5.6 and Sonnet 5.6: The System Card</title>
       <link>https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/</link>
