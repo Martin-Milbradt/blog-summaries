@@ -20,7 +20,7 @@ class MissingModelError(Exception):
 
 
 def configured_model() -> str:
-    """Model id to use: SUMMARY_MODEL (CI repo variable) wins, then the global LLM_MAX tier."""
+    """Model id to use: SUMMARY_MODEL (set in update-feed.yml) wins, then the global LLM_MAX tier."""
     model = (
         os.environ.get("SUMMARY_MODEL", "").strip()
         or os.environ.get("LLM_MAX", "").strip()
@@ -33,7 +33,7 @@ def configured_model() -> str:
 
 
 def configured_fallback_model() -> str | None:
-    """Model retried after a refusal: FALLBACK_MODEL (CI repo variable) wins, then LLM_STRONG.
+    """Model retried after a refusal: FALLBACK_MODEL (set in update-feed.yml) wins, then LLM_STRONG.
 
     Refusals are per-model rather than per-provider, so any model that does not
     share SUMMARY_MODEL's content restrictions works here.

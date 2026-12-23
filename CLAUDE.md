@@ -53,8 +53,8 @@ Bot protection is a per-publication Substack setting, so check a new Substack so
 ## Environment
 
 - `OPENROUTER_API_KEY` -- required for LLM summarization
-- `SUMMARY_MODEL` -- model id; the CI repo variable wins, then the global `LLM_MAX` tier. With neither set, `configured_model()` raises `MissingModelError` rather than picking one.
-- `FALLBACK_MODEL` -- model retried when `SUMMARY_MODEL` refuses an article; the CI repo variable wins, then the global `LLM_STRONG` tier. Unset means no retry. Refusals are per-model, not per-provider, so a sibling model from the same provider is a valid choice.
-- `KNOWLEDGE_CUTOFF` -- optional cutoff stated in the prompt (CI repo variable), defaults to `DEFAULT_KNOWLEDGE_CUTOFF`. It describes the configured model, so revisit it when `SUMMARY_MODEL` changes.
+- `SUMMARY_MODEL` -- model id; the value set in `update-feed.yml` wins in CI, then the global `LLM_MAX` tier. With neither set, `configured_model()` raises `MissingModelError` rather than picking one.
+- `FALLBACK_MODEL` -- model retried when `SUMMARY_MODEL` refuses an article; the value set in `update-feed.yml` wins in CI, then the global `LLM_STRONG` tier. Unset means no retry. Refusals are per-model, not per-provider, so a sibling model from the same provider is a valid choice.
+- `KNOWLEDGE_CUTOFF` -- optional cutoff stated in the prompt (set in `update-feed.yml`), defaults to `DEFAULT_KNOWLEDGE_CUTOFF`. It describes the configured model, so revisit it when `SUMMARY_MODEL` changes.
 
 `--pages N` scans older archive pages as well as the feed. The WordPress feed holds 10 entries and Substack feeds 20, so an outage longer than that drops articles out of reach; `--pages 2` recovers them. Backfilling a whole archive is the same command with a large N.

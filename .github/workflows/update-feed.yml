@@ -24,10 +24,10 @@ jobs:
 
       - name: Generate feeds
         env:
-          FALLBACK_MODEL: ${{ vars.FALLBACK_MODEL }}
-          KNOWLEDGE_CUTOFF: ${{ vars.KNOWLEDGE_CUTOFF }}
+          FALLBACK_MODEL: anthropic/claude-opus-5.5
+          KNOWLEDGE_CUTOFF: October 2026
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          SUMMARY_MODEL: ${{ vars.SUMMARY_MODEL }}
+          SUMMARY_MODEL: "~anthropic/claude-opus-latest"
         run: uv run blog-summaries
 
       # always(): a refused article fails the previous step on purpose, but the
