@@ -6,7 +6,7 @@
     <atom:link href="https://martinmilbradt.de/blog-summaries/zvi/feed.xml" rel="self" type="application/rss+xml"/>
     <description>LLM-generated four-paragraph summaries of Zvi Mowshowitz's blog posts.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:22:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:40:53 +0000</lastBuildDate>
     <item>
       <title>METR at Anthropic: The Misalignment Report</title>
       <link>https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/</link>
